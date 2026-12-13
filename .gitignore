@@ -1,0 +1,20 @@
+# Program data created while running
+votes.txt
+voted.txt
+closed.txt
+tamper_log.txt
+
+# Build output
+*.exe
+*.o
+*.obj
+evoting
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
+*.sdf
+*.opensdf

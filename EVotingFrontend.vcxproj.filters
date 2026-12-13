@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4B04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+    <Filter Include="Backend (original)">
+      <UniqueIdentifier>{2B0F3C8D-7A41-4E5B-8F62-1C9D4E7A3B15}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\MainWindow.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\PinDialog.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\Theme.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\TextUtil.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\BackendBridge.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="src\ExcelExport.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\MainWindow.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\PinDialog.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\Theme.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\TextUtil.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\BackendBridge.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="src\ExcelExport.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\03_Source_Code\ElectronicVoting.cpp"><Filter>Backend (original)</Filter></None>
+  </ItemGroup>
+</Project>
