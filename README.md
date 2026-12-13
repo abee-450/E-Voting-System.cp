@@ -1,24 +1,31 @@
-Electronic-Voting-System
-A Computer Programming project based on an Electronic Voting System using C++.
+# Electronic Voting System
 
-Project Overview
-The Electronic Voting System is a Computer Programming project designed to make the voting process easier, faster, and more organized through a computerized system.
+A Computer Programming semester project based on an **Electronic Voting System** using **C++**.
 
-Objectives
-To provide a simple electronic voting process.
-To reduce manual counting errors.
-To calculate and display election results.
-To make the voting process more efficient.
-Technologies Used
-Programming Language: C++
-Concepts: Variables, Conditional Statements, Loops, Functions and Arrays.
-Features
-Voter registration or identification.
-Candidate selection.
-Vote counting.
-Displaying election results.
-Team Members
-Member 1: [ZAINAB SAFDAR]
-Member 2: [ABEEHA IHSAN]
-Project Type
-Computer Programming Semester Project.
+## Project Overview
+The Electronic Voting System is designed to make the voting process easier, faster, and more organized through a computerized system. It reduces manual effort and minimizes counting errors.
+
+## Objectives
+- Provide a simple electronic voting process
+- Reduce manual counting errors
+- Calculate and display election results
+- Make the voting process more efficient
+
+## Technologies Used
+- **Programming Language:** C++
+- **Concepts Used:** Variables, Conditional Statements, Loops, Functions, and Arrays
+
+## Features
+- Voter registration / identification
+- Candidate selection
+- Vote counting
+- Displaying election results
+
+## Team Members
+| Member | Name            |
+|--------|-----------------|
+| 1      | Zainab Safdar   |
+| 2      | Abeeha Ihsan    |
+
+## Project Type
+Computer Programming Semester Project
